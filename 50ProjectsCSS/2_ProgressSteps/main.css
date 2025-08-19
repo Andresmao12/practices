@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --bg: #111;
+  --select: #2af;
+  --desSelct: #777;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  font-family: sans-serif;
+  background-color: var(--bg);
+}
+
+.container {
+  width: 400px;
+  height: 40px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  position: relative;
+}
+
+.circle {
+  width: 40px;
+  height: 100%;
+  border: 2px solid var(--desSelct);
+  border-radius: 50%;
+  color: #fff;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  position: relative;
+  z-index: 10;
+  background-color: var(--bg);
+
+  cursor: pointer;
+}
+
+.line {
+  position: absolute;
+
+  width: 100%;
+  height: 5px;
+  left: 0;
+  background-color: var(--desSelct);
+}
+
+.cnt-btn input {
+  padding: 8px 30px;
+  margin: 0 5px;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+
+
+  background-color: var(--select);
+  cursor: pointer;
+}
+
+.active {
+  border-color: var(--select);
+}
+
+input[disabled] {
+  background-color: var(--desSelct);
+  cursor: no-drop;
+}
+
+.progressBar {
+  position: absolute;
+  width: 0%;
+  height: 100%;
+
+  background-color: var(--select);
+}

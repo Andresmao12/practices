@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" type="text/css" href="styleAccess.css" />
+
+    <title>Register</title>
+  </head>
+  <body>
+    <main>
+      <p class="link"><a href="login.html">Login</a></p>
+      <div class="target">
+        <h2>Sing up</h2>
+        <form action="" class="form-register">
+          <div class="inp-cont">
+            <input type="text" id="user" placeholder=" " />
+            <label for="user">User</label>
+          </div>
+          <div class="inp-cont">
+            <input type="number" id="phone" placeholder=" " />
+            <label for="phone">Phone</label>
+          </div>
+          <div class="inp-cont">
+            <input type="password" id="nPassword" placeholder=" " />
+            <label for="nPassword">New password</label>
+          </div>
+          <div class="inp-cont">
+            <input type="password" id="cPassword" placeholder=" " />
+            <label for="cPassword">Confirm pasword</label>
+          </div>
+          <div class="hidden cont-msg"><p class="msg-error"></p></div>
+          <button type="submit" id="btn-login">Send</button>
+        </form>
+      </div>
+    </main>
+
+    <script src="register.js"></script>
+  </body>
+</html>
